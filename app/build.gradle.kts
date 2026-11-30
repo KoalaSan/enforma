@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.enforma"
+    namespace = "com.koalasa.enforma"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.enforma"
+        applicationId = "com.koalasa.enforma"
         minSdk = 26
         targetSdk = 35
         versionCode = 16
