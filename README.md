@@ -5,6 +5,14 @@ No necesita gimnasio ni apenas material: incluye un catálogo de ejercicios con 
 rutinas guiadas, plantillas, calendario, tutorial interactivo, temporizador de intervalos,
 seguimiento de progreso y muchos ajustes.
 
+## Descargar e instalar
+
+- **APK 3.4**: [`apk/enforma-3.4.apk`](apk/enforma-3.4.apk) (18,8 MB, Android 8.0 o superior).
+  Está firmado con la clave de depuración: se instala y actualiza sin problema en el mismo
+  dispositivo, pero no vale para publicar en Play Store.
+- Para hacer tu propia versión firmada y seguir programando, mira
+  [`docs/BUILD.md`](docs/BUILD.md).
+
 ## Funciones
 
 ### Navegación principal
