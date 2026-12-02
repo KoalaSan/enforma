@@ -121,11 +121,7 @@ object UpdateManager {
                 }
             }
             
-            if (tagName != null && name != null) {
-                ReleaseInfo(tagName, name, body, apkUrl)
-            } else {
-                null
-            }
+            ReleaseInfo(tagName, name ?: tagName, body ?: "", apkUrl)
         } catch (e: Exception) {
             Log.e(TAG, "Error parsing release info", e)
             null
@@ -220,7 +216,7 @@ object UpdateManager {
 
     fun getVersionName(context: Context): String {
         return try {
-            context.packageManager.getPackageInfo(context.packageName, 0).versionName
+            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.0"
         } catch (e: PackageManager.NameNotFoundException) {
             "1.0"
         }
