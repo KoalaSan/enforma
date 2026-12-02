@@ -42,5 +42,7 @@ fun computeAchievements(data: AppData, now: Long = System.currentTimeMillis()): 
         Achievement("habits_10", "Rutina sana", "Marca 10 hábitos", habitChecks, 10),
         Achievement("nutrition_7", "Nutrición consciente", "Registra comidas en 7 días", nutritionDays, 7),
         Achievement("challenge_done", "Reto cumplido", "Completa un reto", challengesDone, 1),
+        Achievement("master_50", "Leyenda de EnForma", "Completa 50 sesiones de entrenamiento", sessions.size, 50),
+        Achievement("calories_5000", "Quema total", "Acumula 5000 calorías quemadas", sessions.sumOf { it.calories }.toInt(), 5000),
     )
 }
