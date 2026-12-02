@@ -25,6 +25,9 @@ val Mint = Color(0xFF0D9488)
 val Violet = Color(0xFF7C3AED)
 val Sunset = Color(0xFFE11D48)
 val CyberCyan = Color(0xFF06B6D4)
+val Emerald = Color(0xFF10B981)
+val Gold = Color(0xFFF59E0B)
+val Arctic = Color(0xFF38BDF8)
 
 fun accentSeed(accent: AccentColor): Color = when (accent) {
     AccentColor.CORAL -> Coral
@@ -33,6 +36,9 @@ fun accentSeed(accent: AccentColor): Color = when (accent) {
     AccentColor.VIOLET -> Violet
     AccentColor.SUNSET -> Sunset
     AccentColor.CYBER -> CyberCyan
+    AccentColor.EMERALD -> Emerald
+    AccentColor.GOLD -> Gold
+    AccentColor.ARCTIC -> Arctic
 }
 
 fun accentName(accent: AccentColor): String = when (accent) {
@@ -42,6 +48,9 @@ fun accentName(accent: AccentColor): String = when (accent) {
     AccentColor.VIOLET -> "Violeta"
     AccentColor.SUNSET -> "Atardecer"
     AccentColor.CYBER -> "Cyber"
+    AccentColor.EMERALD -> "Esmeralda"
+    AccentColor.GOLD -> "Oro Real"
+    AccentColor.ARCTIC -> "Ártico"
 }
 
 private fun cyberScheme(isDark: Boolean) = if (isDark) {

@@ -7,7 +7,7 @@ import kotlin.math.roundToInt
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
 @Serializable
-enum class AccentColor { CORAL, OCEAN, MINT, VIOLET, SUNSET, CYBER }
+enum class AccentColor { CORAL, OCEAN, MINT, VIOLET, SUNSET, CYBER, EMERALD, GOLD, ARCTIC }
 
 @Serializable
 enum class Difficulty { PRINCIPIANTE, INTERMEDIO, AVANZADO }
