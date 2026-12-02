@@ -93,11 +93,11 @@ fun WeightChart(
             Offset(x, y.coerceIn(0f, size.height))
         }
         coords.zipWithNext().forEach { (a, b) ->
-            drawLine(color = color, start = a, end = b, strokeWidth = 4f)
+            drawLine(color = color, start = a, end = b, strokeWidth = 5f)
         }
         coords.forEach { point ->
-            drawCircle(color = color, radius = 6f, center = point)
-            drawCircle(color = Color.White, radius = 2.5f, center = point)
+            drawCircle(color = color, radius = 7f, center = point)
+            drawCircle(color = Color.White, radius = 3f, center = point)
         }
     }
     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
@@ -143,11 +143,11 @@ fun ExerciseProgressChart(
                 Offset(x, y.coerceIn(0f, size.height))
             }
             coords.zipWithNext().forEach { (a, b) ->
-                drawLine(color = color, start = a, end = b, strokeWidth = 4f)
+                drawLine(color = color, start = a, end = b, strokeWidth = 5f)
             }
             coords.forEach { point ->
-                drawCircle(color = color, radius = 6f, center = point)
-                drawCircle(color = Color.White, radius = 2.5f, center = point)
+                drawCircle(color = color, radius = 7f, center = point)
+                drawCircle(color = Color.White, radius = 3f, center = point)
             }
         }
         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {

@@ -549,7 +549,8 @@ data class BackupData(
 
 fun defaultIntervalPresets(): List<IntervalPreset> = listOf(
     IntervalPreset("tabata", "Tabata clásico", 20, 10, 8, 0, 0),
-    IntervalPreset("hiit", "HIIT 40/20", 40, 20, 10, 60, 60),
+    IntervalPreset("hiit40", "HIIT 40/20", 40, 20, 6, 0, 0),
+    IntervalPreset("emom", "EMOM / Fuerza", 50, 10, 10, 10, 0),
     IntervalPreset("interval", "Intervalos 30/30", 30, 30, 8, 60, 60),
     IntervalPreset("express", "Express 15/5", 15, 5, 12, 30, 30),
 )

@@ -18,13 +18,13 @@ import com.koalasa.enforma.data.AccentColor
 import com.koalasa.enforma.data.AppSettings
 import com.koalasa.enforma.data.ThemeMode
 
-val Coral = Color(0xFFE8512B)
-val CoralDark = Color(0xFFB93616)
-val Ocean = Color(0xFF2E6BE6)
-val Mint = Color(0xFF159C77)
-val Violet = Color(0xFF7B4FD8)
-val Sunset = Color(0xFFD6336C)
-val CyberCyan = Color(0xFF00F5D4)
+val Coral = Color(0xFFF05228)
+val CoralDark = Color(0xFFC43815)
+val Ocean = Color(0xFF2563EB)
+val Mint = Color(0xFF0D9488)
+val Violet = Color(0xFF7C3AED)
+val Sunset = Color(0xFFE11D48)
+val CyberCyan = Color(0xFF06B6D4)
 
 fun accentSeed(accent: AccentColor): Color = when (accent) {
     AccentColor.CORAL -> Coral
