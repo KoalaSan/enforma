@@ -103,9 +103,9 @@ object UpdateManager {
 
     private fun parseReleaseInfo(json: String): ReleaseInfo? {
         return try {
-            val tagName = extractString(json, "\"tag_name\":")
-            val name = extractString(json, "\"name\":")
-            val body = extractString(json, "\"body\":")
+            val tagName = extractString(json, "\"tag_name\":") ?: return null
+            val name = extractString(json, "\"name\":") ?: tagName
+            val body = extractString(json, "\"body\":") ?: ""
             
             // Find APK asset URL
             var apkUrl: String? = null
